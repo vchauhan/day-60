@@ -1,2 +1,6 @@
 # day-60
 Final Review, Portfolio &amp; Graduation
+[30-day-growth-plan.md](https://github.com/user-attachments/files/30533828/30-day-growth-plan.md)
+[challenge-retrospective.md](https://github.com/user-attachments/files/30533829/challenge-retrospective.md)[PORTFOLIO.md](https://github.com/user-attachments/files/30533833/PORTFOLIO.md)
+[future-scope.md](https://github.com/user-attachments/files/30533832/future-scope.md)
+[daily-build-prompt.md](https://github.com/user-attachments/files/30533831/daily-build-prompt.md)
